@@ -1,0 +1,8 @@
+{
+  "folders": [{"path": "."}],
+  "settings": {"python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe"},
+  "launch": {"version": "0.2.0", "configurations": [
+    {"name": "AirFrame", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "console": "integratedTerminal"},
+    {"name": "60 秒实验", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/main.py", "args": ["--lab"], "console": "integratedTerminal"}
+  ]}
+}
